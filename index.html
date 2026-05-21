@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebPecel</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="">
+</head>
+<!-- CARD IDENTITAS -->
+<div class="identity-popup" id="identityPopup">
+
+    <div class="identity-card">
+
+        <span class="close-card" onclick="closeCard()">
+            ✕
+        </span>
+
+        <h2>Informasi Pribadi</h2>
+
+        <div class="info-box">
+            <span>Nama</span>
+            <p>Celsia Nur Fadillah</p>
+        </div>
+
+        <div class="info-box">
+            <span>Riwayat Pendidikan</span>
+            <p>Universitas Islam Riau - Teknik Informatika</p>
+        </div>
+
+        <div class="info-box">
+            <span>Alamat</span>
+            <p>Riau, Indonesia</p>
+        </div>
+
+        <div class="info-box">
+            <span>Keahlian</span>
+            <p>HTML, CSS, Ui Design DLL</p>
+        </div>
+        <div class="info-box">
+            <span>Deskrpsi singkat</span>
+            <p>Saya seorang mahasiswa yang sedang belajar cara mengembangkan website dengan baik.</p>
+        </div>
+
+    </div>
+
+</div>
+<body>
+    <!-- HEAD -->
+   <nav class="navbar">
+
+    <h2><i>EcelWeb.io</i></h2>
+
+    <ul class="nav-menu">
+        <li><a href="#Beranda">Beranda</a></li>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#skil">Keahlian</a></li>
+        <li><a href="#project">Project</a></li>
+        <li><a href="#">Spesial Page</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+    </ul>
+
+    <!-- HAMBURGER -->
+    <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+   </nav>
+
+   <!-- beranda -->
+    <section class="Beranda" id="Beranda">
+        <div class="container">
+            <div class="content">
+                <h2 class="hero1">My Personal Profile</h2>
+                <h3 class="hero1" style="margin-bottom: 10px;">HI, I'M</h3>
+                <h1 class="hero" style="color: #872d2d;"> <i> Celsia Nur Fadillah </i></h1>
+                <p class="tulisan">Selamat datang di website portofolio Ecel. Disini saya menyimpan berbagai project, pembelajaran coding, dan perkembangan saya dalam dunia teknologi serta pengembangan website modren.</p>
+                <div class="hero-button">
+                    <button class="btn-detail" onclick="openCard()">
+                         Info Detail
+                    </button>
+                </div>
+            </div>
+            <div class="foto">
+                <img class="foto" src="src/pecel.png" alt="">
+            </div>
+        </div>
+    </section>
+
+     <script src="script.js"></script>
+</body>
+</html>

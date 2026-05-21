@@ -1,0 +1,266 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+ 
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: rgb(255, 255, 255);
+    color: #f5f5f5;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 20px;
+    background: #4f1f1f;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+.navbar h2 {
+    margin: 0 100px;
+    font-weight: 900;
+
+}
+/* MENU */
+.nav-menu {
+    margin: 0 100px;
+    display: flex;
+    gap: 60px;
+    list-style: none;
+}
+.nav-menu a {
+    text-decoration: none;
+    color: white;
+}
+.nav-menu a:hover {
+    color: rgb(255, 194, 251);
+    font-weight: 800;
+}
+/* HAMBURGER */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+}
+.hamburger span {
+    width: 28px;
+    height: 3px;
+    background: white;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+/* animasi */
+.hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 6px);
+}
+.hamburger.active span:nth-child(2) {
+    opacity: 0;
+}
+.hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(5px,-6px);
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 140px 120px;
+}
+
+.hero h1 {
+    color: #4f1f1f;
+    
+}
+
+.content .hero{
+    font-size: 48px;
+}
+.content .hero1{
+    color: #4f1f1f;
+    font-size: 26px;
+}
+.content .tulisan{
+    margin-top: 20px;
+    color: #4f1f1f;
+    font-size: 18px;
+    text-align: justify;
+}
+
+
+/* POPUP IDENTITAS */
+.identity-popup {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.45);
+    backdrop-filter: blur(8px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: .35s ease;
+    z-index: 9999;
+}
+.identity-popup.show {
+    opacity: 1;
+    visibility: visible;
+}
+.identity-card {
+    width: 90%;
+    max-width: 400px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.08);
+    backdrop-filter: blur(20px);
+    border-radius: 28px;
+    padding: 28px;
+    color: white;
+    transform: scale(.8);
+    transition: .35s ease;
+    position: relative;
+}
+.identity-popup.show .identity-card {
+    transform: scale(1);
+}
+.identity-card h2 {
+    color: #4f1f1f;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.info-box {
+    background: rgba(255,255,255,0.05);
+    padding: 14px;
+    border-radius: 16px;
+    margin-bottom: 12px;
+}
+.info-box span {
+    font-size: 12px;
+    color: #94a3b8;
+}
+.info-box p {
+    margin-top: 5px;
+    color: white;
+}
+.close-card {
+    position: absolute;
+    top: 18px;
+    right: 20px;
+    font-size: 22px;
+    cursor: pointer;
+    color: #94a3b8;
+}
+
+.hero-button {
+    display: flex;
+    margin: 20px 0px 0px 0px;
+}
+
+.btn-detail {
+    padding: 5px 10px;
+    font-size: 15px;
+    background-color: #4f1f1f;
+    color: aliceblue;
+    font-weight: bold;
+    border-radius: 15px;
+}
+
+.foto {
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+.circle-bg {
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    border-radius: 50%;
+    background:
+    radial-gradient(
+    circle,
+    rgba(56,189,248,.25),
+    transparent 70%
+    );
+}
+.foto img {
+    width: 400px;
+    position: relative;
+    z-index: 2;
+    animation:
+    float 4s ease-in-out infinite;
+}
+/* floating */
+@keyframes float {
+    0%,100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+
+}
+
+.btn-detail:hover {
+    background-color: aliceblue;
+    color: #4f1f1f;
+}
+@media (max-width: 820px) {
+    .hamburger {
+        display: flex;
+    }
+    .nav-menu {
+        position: absolute;
+        top: 80px;
+        right: 10px;
+        width: 140px;
+        padding: 15px 20px;
+        background:  #4f1f1f;
+        flex-direction: column;
+        display: none;
+        margin: 00px;
+        gap: 20px;
+    }
+    .navbar h2 {
+        margin: 0;
+    }
+    .nav-menu li:hover {
+        background-color: rgb(101, 99, 96);
+    }
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .container {
+        padding: 150px 20px;
+        display: flex; 
+        flex-direction: column;
+    }
+
+    .foto img {
+        width: 350px;
+    }
+
+    .content .hero{
+    font-size: 38px;
+   }
+    .content .hero1{
+    font-size: 20px;
+    }
+    .content .tulisan{
+    font-size: 17px;
+    }
+
+    .hero-button {
+        justify-content: center;
+    }
+}
+
